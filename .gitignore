@@ -1,0 +1,14 @@
+# SQL Server backups and local data
+*.bak
+*.mdf
+*.ldf
+*.csv
+
+# Secrets
+.env
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
